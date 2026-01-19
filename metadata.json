@@ -1,0 +1,5 @@
+{
+  "name": "OpsControl",
+  "description": "A high-fidelity internal operations dashboard for distributed system management. Features role-based access, real-time event processing observability, service health monitoring, and administrative controls.",
+  "requestFramePermissions": []
+}
